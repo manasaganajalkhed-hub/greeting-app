@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Greeting App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+    <div class="background-orbits"></div>
+    <div id="animation-layer" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section class="card">
+        <header class="card-header">
+          <h1 class="app-title">Modern Greeting</h1>
+          <p class="app-subtitle">
+            Type your name and let the celebration begin.
+          </p>
+        </header>
+
+        <div class="form-group">
+          <label for="name-input" class="input-label">Enter Your Name</label>
+          <input
+            id="name-input"
+            type="text"
+            class="text-input"
+            placeholder="Type your name here"
+            autocomplete="off"
+          />
+        </div>
+
+        <button id="greet-btn" class="primary-button" type="button">
+          Greet
+        </button>
+
+        <p id="greeting-output" class="greeting-text" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+
